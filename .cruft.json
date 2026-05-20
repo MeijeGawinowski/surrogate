@@ -1,0 +1,23 @@
+{
+  "template": "https://github.com/openalea/cookiecutter-openalea/",
+  "commit": "46f5edb59afbd65e477825b55855daeb73c9244b",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "full_name": "Meije Gawinowski",
+      "email": "meije.gawinowski@inrae.fr",
+      "github_username": "MeijeGawinowski",
+      "project_name": "surrogate",
+      "project_slug": "surrogate",
+      "description": "Surrogate methods for FSPM",
+      "pure_python": true,
+      "version": "0.0.1",
+      "_copy_without_render": [
+        ".github/workflows/openalea_ci.yml"
+      ],
+      "_template": "https://github.com/openalea/cookiecutter-openalea/",
+      "_commit": "46f5edb59afbd65e477825b55855daeb73c9244b"
+    }
+  },
+  "directory": null
+}
