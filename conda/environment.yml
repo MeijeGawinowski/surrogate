@@ -4,6 +4,11 @@ channels:
   - openalea3
 dependencies:
   - python
+  - pandoc
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
   - pip
   - pip:
       - -e '..[test,dev,doc]'
